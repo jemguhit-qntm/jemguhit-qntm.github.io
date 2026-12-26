@@ -1,0 +1,19 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+<style>
+.spark{animation:move 4s linear infinite;opacity:0}
+@keyframes move{0%{stroke-dashoffset:11;opacity:0}4%{opacity:1}24%{opacity:.95}28%,100%{stroke-dashoffset:-103;opacity:0}}
+circle[cx="330"]{animation:hit 4s ease-out infinite}@keyframes hit{0%,69%,100%{fill:#8bd9fd;fill-opacity:0}77%{fill:#fff;fill-opacity:1}}
+svg:target *{animation:none!important}
+@media(prefers-reduced-motion:reduce){svg:not(:has(#play:target)) *{animation:none!important}}
+</style>
+<defs><g id="play"/><radialGradient id="g" r=".72"><stop stop-color="#56305b"/><stop offset="1" stop-color="#1c1933"/></radialGradient></defs><rect width="360" height="240" fill="url(#g)"/>
+<path d="M18 45L108 120L18 195M226 64L330 28M226 64L330 99M226 176L330 140M226 176L330 212" stroke="#a6e2fc" fill="none" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M108 120H150L226 64M150 120L226 176" stroke="#ff9dac" fill="none" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path class="spark" d="M18 45L108 120" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-4s"/>
+<path class="spark" d="M18 195L108 120" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-4s"/>
+<path class="spark" d="M108 120H150L226 64" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-3s"/>
+<path class="spark" d="M108 120H150L226 176" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-3s"/>
+<path class="spark" d="M226 64L330 28" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-2s"/>
+<path class="spark" d="M226 64L330 99" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-2s"/>
+<path class="spark" d="M226 176L330 140" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-2s"/>
+<path class="spark" d="M226 176L330 212" pathLength="100" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 130" style="animation-delay:-2s"/><circle cx="108" cy="120" r="6" fill="#ffadc6" opacity="1"/><circle cx="150" cy="120" r="6" fill="#ffadc6" opacity="1"/><circle cx="226" cy="64" r="18" fill="#ffadc6" opacity="1"/><text x="226" y="71" font-style="italic" font-family="Georgia" font-size="22" text-anchor="middle" fill="#361235">H</text><circle cx="226" cy="176" r="18" fill="#ffadc6" opacity="1"/><text x="226" y="183" font-style="italic" font-family="Georgia" font-size="22" text-anchor="middle" fill="#361235">H</text><circle cx="330" cy="28" r="7" fill="none" stroke="#8bd9fd" stroke-width="2" opacity="1"/><circle cx="330" cy="99" r="7" fill="none" stroke="#8bd9fd" stroke-width="2" opacity="1"/><circle cx="330" cy="140" r="7" fill="none" stroke="#8bd9fd" stroke-width="2" opacity="1"/><circle cx="330" cy="212" r="7" fill="none" stroke="#8bd9fd" stroke-width="2" opacity="1"/></svg>

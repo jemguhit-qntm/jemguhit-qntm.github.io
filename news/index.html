@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News &amp; talks · Jem Guhit</title>
+<meta name="description" content="Jem Guhit is a research scientist in London working on generative models, quantum chemistry, and experimental particle physics. Publications, talks, and CV.">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('jg-mode')||'light'}catch(e){}</script>
+<script defer src="../site.js"></script>
+</head>
+<body id="home" data-page="news">
+<a href="#main" class="skip">Skip to content</a>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="scholar" viewBox="0 0 24 24"><path d="M1 9 12 3l11 6-11 6ZM5 11v6q7 6 14 0v-6M22 10v7"/></symbol>
+<symbol id="linked" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm2 7v10h3V9zm1.5-4.9a1.8 1.8 0 1 0 .01 3.6 1.8 1.8 0 0 0-.01-3.6zM10 9v10h3v-5c0-3.1 3.3-3.5 3.3 0v5h3v-6c0-5.3-4.6-4.9-6.3-2.8V9z"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path d="M9 22v-3c-3 1-4-1-4.7-2M15 22v-3.7c0-1-.3-1.6-.9-2.1 3-.3 5.6-1.3 5.6-5.9 0-1.2-.4-2.3-1.3-3.2.2-1 .2-2-.2-3-1.1-.1-2.4.4-3.5 1.1a12 12 0 0 0-5.5 0C8.1 4.5 7 4 5.8 4.1c-.4 1-.4 2-.2 3-.9.9-1.3 2-1.3 3.2 0 4.6 2.6 5.6 5.6 5.9-.6.5-.9 1.1-.9 2.1V22a10.5 10.5 0 1 1 6 0Z"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z"/></symbol>
+<symbol id="n-spark" viewBox="0 0 16 16"><path d="M8 1Q9 7 15 8Q9 9 8 15Q7 9 1 8Q7 7 8 1Z" fill="#ffce74" stroke-width="1.3"/></symbol>
+<symbol id="n-compute" viewBox="0 0 64 64">
+ <path d="M24 42h16l3 11H21Z" fill="#aea0dd"/><rect x="5" y="12" width="54" height="35" rx="5" fill="#c6a9ec"/><rect x="10" y="17" width="44" height="24" rx="2" fill="#413254"/>
+ <path d="M15 30h6l4-7 6 13 5-10 4 4h8" stroke="#88ebda"/><path d="M16 54h32"/><use href="#n-spark" width="17" height="17" x="43" y="2"/>
+</symbol>
+<symbol id="n-light" viewBox="0 0 64 64">
+ <g fill="#ffa5bb"><ellipse cx="32" cy="32" rx="10" ry="27"/><ellipse cx="32" cy="32" rx="10" ry="27" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="10" ry="27" transform="rotate(120 32 32)"/></g>
+ <circle cx="32" cy="32" r="13" fill="#ffdb85"/><g stroke-width="1.2"><path d="M26 32q6 6 12 0"/><path d="M27 27v1m10-1v1" stroke-width="2.6"/></g><use href="#n-spark" width="13" height="13" x="45" y="2"/>
+</symbol>
+<symbol id="n-mic" viewBox="0 0 64 64">
+ <g transform="rotate(28 32 32)"><path fill="#94dbdf" d="M24 27h16l-3 29H27Z"/><circle fill="#ef96bb" cx="32" cy="20" r="14"/><path d="M19 24q13-8 26 0M23 15l4-3m-1 14 12 4M32 40v5"/></g>
+ <use href="#n-spark" x="7" y="9" width="16" height="16"/><path d="m49 39 5 5m-8 0 2 5" stroke="#ec9a52" stroke-width="3"/>
+</symbol>
+<symbol id="n-workshop" viewBox="0 0 64 64">
+ <rect x="4" y="8" width="38" height="29" rx="9" fill="#c7aff7"/><path d="M13 18h20m-20 8h10"/>
+ <path fill="#86d5ce" d="M32 23h18q10 0 10 10v7q0 10-10 10v8l-11-8h-7q-9 0-9-10v-7q0-10 9-10Z"/>
+ <path d="M32 37h.1m9 0h.1m9 0h.1" stroke-width="4"/><use href="#n-spark" x="4" y="40" width="17" height="17"/>
+</symbol>
+<symbol id="n-molecule" viewBox="0 0 64 64">
+ <path d="m10 17 20 17 19-17M30 34l14 17M30 34 14 48" stroke-width="5"/><path d="m10 17 20 17 19-17M30 34l14 17M30 34 14 48" stroke="#fbd5cd" stroke-width="2"/>
+ <circle cx="30" cy="34" r="11" fill="#b3a5f2"/><circle cx="10" cy="17" r="7" fill="#75d9cf"/><circle cx="49" cy="17" r="9" fill="#ff9fb2"/><circle cx="44" cy="51" r="7" fill="#ffc16b"/><circle cx="14" cy="48" r="6" fill="#ffabbc"/><path d="M25 31q1-3 5-3m15-13 3-2" stroke="#fff"/>
+</symbol>
+<symbol id="n-atom" viewBox="0 0 64 64">
+ <g stroke="currentColor" stroke-width="2.4"><ellipse cx="32" cy="32" rx="28" ry="10"/><ellipse cx="32" cy="32" rx="28" ry="10" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="28" ry="10" transform="rotate(-60 32 32)"/></g>
+ <circle cx="32" cy="32" r="6" fill="#ff9cb6"/><circle cx="18" cy="10" r="4.3" fill="#ffd47d"/><circle cx="57" cy="36" r="4.3" fill="#80dfd2"/><circle cx="19" cy="55" r="4.3" fill="#c2aff8"/>
+</symbol>
+<symbol id="n-london" viewBox="0 0 64 64">
+ <path fill="#b5a3e6" d="M6 57V38l10-6 10 6v19m14 0V40l8-6 10 6v17"/><path fill="#f3bd75" d="M23 57V19h18v38Z"/><path d="M20 20 32 6l12 14ZM32 3v4" fill="#75d2c8"/><circle cx="32" cy="30" r="7" fill="#fff5db"/><path d="M32 26v4l3 2M4 57h56m-32-14v8m8-8v8M12 43v6m40-6v6"/><use href="#n-spark" x="45" y="9" width="14" height="14"/>
+</symbol>
+<symbol id="n-degree" viewBox="0 0 64 64">
+ <path d="M15 26v17q17 13 34 0V26" fill="#9b87d2"/><path d="M3 23 32 10l29 13-29 13Z" fill="#c7b1f8"/><path d="m32 23 23 4v15" stroke="#ca8028" stroke-width="3"/><circle cx="55" cy="42" r="3" fill="#ffe195"/><path d="M52 45h6l2 9H50Z" fill="#ffcb71"/><use href="#n-spark" x="3" y="34" width="13" height="13"/>
+</symbol>
+<symbol id="n-paper" viewBox="0 0 64 64">
+ <g transform="rotate(-8 32 32)"><path d="M12 6h28l12 12v40H12Z" fill="#ffefd9"/><path d="M40 6v12h12" fill="#f4a8c4"/><path d="M19 16h13M19 38h24m-24 7h24m-24 7h15"/><path d="M19 29h5l4-7 5 10 5-7 3 4h4" stroke="#a04578"/></g><use href="#n-spark" x="44" y="34" width="18" height="18"/>
+</symbol>
+<symbol id="n-collider" viewBox="0 0 64 64">
+ <path d="M21 5h22l16 16v22L43 59H21L5 43V21Z" fill="#f396af"/><circle cx="32" cy="32" r="22" fill="#d2c0fa"/><circle cx="32" cy="32" r="16" fill="#473556"/>
+ <path d="M32 32 8 25m24 7q6-17 19-17M32 32q-10 7-11 20m11-20q7-2 17 9" stroke="#84e0db" stroke-width="2.3"/><use href="#n-spark" x="23" y="23" width="18" height="18"/>
+</symbol>
+<symbol id="n-poster" viewBox="0 0 64 64">
+ <path d="M32 7v40m-7-5-9 15m23-15 9 15" stroke="currentColor" stroke-width="3"/>
+ <rect x="7" y="11" width="50" height="33" rx="3" fill="#ffefd9"/><path d="M15 18h33M36 25h13m-13 6h13m-13 6h8"/>
+ <circle cx="22" cy="30" r="8" fill="#7bd4cd"/><path d="M22 30v-8a8 8 0 0 1 8 8Z" fill="#fd9fbd"/>
+</symbol>
+<symbol id="n-network" viewBox="0 0 64 64">
+ <circle cx="32" cy="32" r="23" fill="#9ed7f1"/><ellipse cx="32" cy="32" rx="11" ry="23"/><path d="M10 26h44M10 38h44"/><ellipse cx="32" cy="32" rx="31" ry="10" transform="rotate(-35 32 32)" stroke="#d17a97" stroke-width="3"/><circle cx="12" cy="53" r="5" fill="#ffcb71"/><circle cx="54" cy="12" r="5" fill="#ffafc4"/>
+</symbol>
+<symbol id="n-campus" viewBox="0 0 64 64">
+ <path d="M10 26h44v26H10Z" fill="#fee6a0"/><path d="M4 23 32 7l28 16v4H4Z" fill="#9ebdf4"/><circle cx="32" cy="18" r="3" fill="#fff1ce"/><path d="M15 29v20m11-20v20m12-20v20m11-20v20" stroke-width="4"/><path d="M6 51h52v6H6Z" fill="#bdadf9"/>
+</symbol>
+</svg>
+<header><div class="shell mast">
+<a class="brand" href="../">Jem Guhit</a>
+<button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"><svg><use href="#sun"/></svg><svg><use href="#moon"/></svg></button>
+<nav aria-label="Main"><a href="../">Home</a><a href="../news/" aria-current="page">News</a><a href="../publications/">Publications</a><a href="../contact/">Contact</a></nav>
+<button type="button" id="search" aria-label="Search publications and talks" title="Search publications and talks"><svg><use href="#lens"/></svg></button>
+</div></header>
+<div class="strip" aria-hidden="true"><canvas id="tracks"></canvas></div>
+<div class="shell layout">
+<aside>
+<img class="portrait" src="../assets/jem.png" alt="Jem Guhit" width="142" height="142">
+<div class="identity"><h2>Jem Guhit</h2><p>Research Scientist<br>Quantinuum · London, UK</p></div>
+<div class="profiles">
+<a href="https://scholar.google.com/citations?user=5KLFD38AAAAJ&amp;hl=en"><svg><use href="#scholar"/></svg>Google Scholar</a>
+<a href="https://www.linkedin.com/in/jem-guhit/"><svg><use href="#linked"/></svg>LinkedIn</a>
+<a href="https://github.com/jemguhit-qntm"><svg><use href="#github"/></svg>GitHub</a>
+<a href="mailto:guhitjem@gmail.com"><svg><use href="#mail"/></svg>Email</a>
+<a href="../assets/Jem_Guhit_Public_CV.pdf"><svg><use href="#doc"/></svg>CV (PDF)</a>
+</div>
+</aside>
+<main id="main">
+<section id="news"><div class="paper-heading"><h1>News &amp; talks</h1><button id="motion" type="button" hidden>Pause motion</button></div>
+<ul class="news-list">
+<li id="talk-0"><svg class="news-icon" aria-hidden="true"><use href="#n-compute"/></svg><span><time datetime="2026-11-18" aria-label="Nov 2026">11/26:</time> Presented <a href="https://www.quantinuum.com/jp/blog/super-computing-26">Learning Quantum State Preparation with Generative AI</a> with NVIDIA’s Pooja Rao at SC26 in Chicago.</span></li>
+<li id="talk-1"><svg class="news-icon" aria-hidden="true"><use href="#n-light"/></svg><span><time datetime="2026-10-19" aria-label="Oct 2026">10/26:</time> Our <a href="https://arxiv.org/abs/2610.26689">preprint on photodynamic materials</a> is out, together with the <a href="https://github.com/Quantinuum/MeasurementEfficientEnergyEstimatorDataCode">data and analysis code</a>.</span></li>
+<li id="talk-2"><svg class="news-icon" aria-hidden="true"><use href="#n-mic"/></svg><span><time datetime="2026-09-25" aria-label="Sep 2026">09/26:</time> Gave an invited talk at the University of Waterloo’s <a href="https://uwaterloo.ca/institute-for-quantum-computing/machine-learning-advance-quantum-technologies-ml4qt-schedule">ML4QT Symposium</a> on what generative models can learn about quantum states.</span></li>
+<li id="talk-3"><svg class="news-icon" aria-hidden="true"><use href="#n-workshop"/></svg><span><time datetime="2026-09-18" aria-label="Sep 2026">09/26:</time> Co-organized and chaired sessions at the <a href="https://qce.quantum.ieee.org/2026/qce26-schedule/qai-schedule/">AI for Quantum workshop</a> at IEEE Quantum Week in Toronto.</span></li>
+<li id="talk-4"><svg class="news-icon" aria-hidden="true"><use href="#n-molecule"/></svg><span><time datetime="2026-07-24" aria-label="Jul 2026">07/26:</time> Shared our <a href="https://arxiv.org/abs/2607.22468">work with NVIDIA and Pfizer</a> on learning molecular ground-state preparation from examples.</span></li>
+<li id="talk-5"><svg class="news-icon" aria-hidden="true"><use href="#n-atom"/></svg><span><time datetime="2026-03-16" aria-label="Mar 2026">03/26:</time> Spoke at the <a href="https://meetings-archive.aps.org/smt/2026/mar-c08/7/">APS Global Physics Summit</a> in Denver about using generative AI to prepare quantum states.</span></li>
+<li id="talk-6"><svg class="news-icon" aria-hidden="true"><use href="#n-london"/></svg><span><time datetime="2025-06" aria-label="Jun 2025">06/25:</time> Joined <a href="https://www.quantinuum.com/">Quantinuum</a> in London as a research scientist working on AI for quantum chemistry.</span></li>
+<li id="talk-7"><svg class="news-icon" aria-hidden="true"><use href="#n-degree"/></svg><span><time datetime="2025-05" aria-label="May 2025">05/25:</time> Completed my PhD in physics at Michigan. My <a href="https://doi.org/10.7302/26858">dissertation</a> covers Higgs boson pair searches and radiation tests for the ATLAS muon detector upgrade.</span></li>
+<li id="talk-8"><svg class="news-icon" aria-hidden="true"><use href="#n-paper"/></svg><span><time datetime="2024-08" aria-label="Aug 2024">08/24:</time> Our ATLAS <a href="https://doi.org/10.1103/PhysRevD.110.032012">search for Higgs boson pairs decaying to two b quarks and two tau leptons</a> appeared in <i>Physical Review D</i>.</span></li>
+<li id="talk-9"><svg class="news-icon" aria-hidden="true"><use href="#n-paper"/></svg><span><time datetime="2024-06" aria-label="Jun 2024">06/24:</time> Published our <a href="https://doi.org/10.1103/PhysRevLett.132.231801">combined ATLAS search for heavy particles decaying into Higgs boson pairs</a> in <i>Physical Review Letters</i>.</span></li>
+<li id="talk-10"><svg class="news-icon" aria-hidden="true"><use href="#n-collider"/></svg><span><time datetime="2023-10" aria-label="Oct 2023">10/23:</time> Presented our <a href="https://arxiv.org/abs/2311.15956">combined search for resonant Higgs boson pair production</a> to the ATLAS Collaboration at CERN.</span></li>
+<li id="talk-11"><svg class="news-icon" aria-hidden="true"><use href="#n-mic"/></svg><span><time datetime="2023-03-30" aria-label="Mar 2023">03/23:</time> Spoke about <a href="https://indico.cern.ch/event/1199314/contributions/5189801/">ATLAS searches for resonances decaying to pairs of heavy bosons</a> at DIS 2023 at Michigan State University.</span></li>
+<li id="talk-12"><svg class="news-icon" aria-hidden="true"><use href="#n-poster"/></svg><span><time datetime="2022-07-08" aria-label="Jul 2022">07/22:</time> Presented a <a href="https://agenda.infn.it/event/28874/contributions/169528/contribution.pdf">poster on Higgs boson pair production</a> at the International Conference on High Energy Physics in Bologna.</span></li>
+<li id="talk-13"><svg class="news-icon" aria-hidden="true"><use href="#n-poster"/></svg><span><time datetime="2022-05-17" aria-label="May 2022">05/22:</time> Presented <a href="https://indico.cern.ch/event/1109611/contributions/4820700/">radiation tests of the ATLAS muon detector electronics</a> in the poster session at the Large Hadron Collider Physics conference.</span></li>
+<li id="talk-14"><svg class="news-icon" aria-hidden="true"><use href="#n-mic"/></svg><span><time datetime="2021-07-12" aria-label="Jul 2021">07/21:</time> Gave a talk on <a href="https://indico.cern.ch/event/1034469/contributions/4432646/">theoretical uncertainties in Higgs boson pair searches</a> at the APS Division of Particles and Fields meeting.</span></li>
+<li id="talk-15"><svg class="news-icon" aria-hidden="true"><use href="#n-network"/></svg><span><time datetime="2021-06-11" aria-label="Jun 2021">06/21:</time> Joined <a href="https://www.es.net/science-engagement/ci-engineering-lunch-and-learn-series">ESnet’s Lunch &amp; Learn series</a> to discuss how we measured the effect of network security on scientific data transfers.</span></li>
+<li id="talk-16"><svg class="news-icon" aria-hidden="true"><use href="#n-compute"/></svg><span><time datetime="2021-05" aria-label="May 2021">05/21:</time> Presented our <a href="https://doi.org/10.1051/epjconf/202125102068">NetBASILISK benchmarks</a> at the virtual Computing in High Energy and Nuclear Physics conference.</span></li>
+<li id="talk-17"><svg class="news-icon" aria-hidden="true"><use href="#n-workshop"/></svg><span><time datetime="2020" aria-label="2020">2020:</time> Co-organized the University of Michigan’s <a href="https://pgss.physics.lsa.umich.edu/about/previous-organizers">Physics Graduate Student Symposium</a>.</span></li>
+<li id="talk-18"><svg class="news-icon" aria-hidden="true"><use href="#n-campus"/></svg><span><time datetime="2019-09" aria-label="Sep 2019">09/19:</time> Started my PhD in physics at the <a href="https://lsa.umich.edu/physics">University of Michigan</a> in Ann Arbor.</span></li>
+<li id="talk-19"><svg class="news-icon" aria-hidden="true"><use href="#n-degree"/></svg><span><time datetime="2019-05" aria-label="May 2019">05/19:</time> Graduated from <a href="https://www.mtholyoke.edu/">Mount Holyoke College</a> with a degree in physics and mathematics.</span></li>
+</ul>
+</section>
+</main></div>
+<footer><div class="shell"><span>© 2026 Jem Guhit</span><a href="#home">Back to top ↑</a></div></footer>
+<dialog id="find" aria-labelledby="search-title"><form method="dialog"><button aria-label="Close search">×</button></form><h2 id="search-title">Search the site</h2><input autofocus type="search" placeholder="Search papers, talks, or topics" aria-label="Search papers, talks, or topics"><div id="hits" aria-live="polite"></div></dialog>
+</body></html>
