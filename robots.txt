@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jemguhit-qntm.github.io/sitemap.xml
